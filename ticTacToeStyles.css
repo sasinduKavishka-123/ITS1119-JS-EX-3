@@ -1,4 +1,8 @@
 
+*{
+    user-select: none;
+}
+
 body{
     width: 100vw;
     height: 100vh;
@@ -36,8 +40,8 @@ body{
     font-family: "Inter", sans-serif;
     text-align: center;
     align-content: center;
-    background-color: #0073FF;
-    color: yellow;
+    background-color: #0052eb;
+    color: #ffff00;
     text-shadow: 0 0 7px #000;
 }
 
@@ -60,8 +64,8 @@ body{
 #winPanel{
     width: 400px;
     height: 120px;
-    background-color: #0059FF;
-    color: yellow;
+    background-color: #0052eb;
+    color: #ffff00;
     font-family: "Grandstander", cursive;
     font-size: 82px;
     text-align: center;
@@ -94,6 +98,13 @@ body{
 }
 
 .boxes{
-    background-color: #0059FF;
+    background-color: #0052eb;
     border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 82px;
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    ;
 }
