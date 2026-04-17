@@ -24,10 +24,10 @@ body{
 
 #buttonHolder{
     display: flex;
+    width: 120%;
     flex-direction: column;
-    align-items: center;
     padding-top: 65%;
-    width: 140%;
+    padding-left: 30px;
 }
 
 .newButton{
@@ -43,6 +43,8 @@ body{
     background-color: #0052eb;
     color: #ffff00;
     text-shadow: 0 0 7px #000;
+    position: relative;
+    left: 45px;
 }
 
 .notePanel{
@@ -52,13 +54,14 @@ body{
     border: none;
     text-align: start;
     width: 80%;
+    left: 0;
 }
 
 #loadingBar{
-    width: 80%;
     height: 15px;
     background-color: #000344;
-    margin-top: -10px;
+    position: absolute;
+    bottom: 310px;
 }
 
 #winPanel{
