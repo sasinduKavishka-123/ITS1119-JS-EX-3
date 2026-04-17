@@ -116,12 +116,8 @@ function checkWinner(mark){
     if(!isFinish){ checkRow(0,4,8, mark) }
     if(!isFinish){ checkRow(2,4,6, mark) }
 
-    console.log(isGameEnd);
-
     // check if game is draw
     isGameEnd = checkIsGameDraw();
-
-    console.log(isGameEnd);
 
     if(isGameEnd){
         disableBoxes();
