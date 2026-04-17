@@ -14,7 +14,7 @@ let timeCount = 0;
 let loadingBarWidth = 0;
 let isGameEnd = false;
 let winStatus = 0       // 1 -> win ,  0 -> draw , -1 -> lost
-
+let intervalObject = null;
 
 
 // hide the win panel and note panel at start
@@ -44,7 +44,7 @@ function animLoadingBar() {
     disableBoxes();
 
     // loading bar animation
-    let intervalObject = setInterval(()=>{
+    intervalObject = setInterval(()=>{
         timeCount += 0.05;
         loadingBarWidth += 7;
         loadingBar.style.width = loadingBarWidth + 'px';
@@ -176,3 +176,18 @@ function displayWin(mark){
     }
     winPanel.style.visibility = 'visible';
 }
+
+// new game reset all
+newBtn.addEventListener('click', ()=>{
+    winStatus = 0;
+    isGameEnd = false;
+    resetLoadingBar();
+    anabelBoxes();
+    winPanel.style.visibility = 'hidden';
+    clearInterval(intervalObject);
+
+    for(let i=0; i<boxes.length; i++){
+        boxes[i].style.backgroundColor = '#0052eb';
+        boxes[i].innerText = '';
+    }
+});
