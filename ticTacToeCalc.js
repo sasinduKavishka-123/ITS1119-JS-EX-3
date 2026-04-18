@@ -167,7 +167,7 @@ function displayWin(mark){
     }
     else if(winStatus === (-1))
     {
-        winPanel.innerText = "You Lost!";
+        winPanel.innerText = "You Lose!";
         winPanel.style.color = '#ff0000';
     }
     else{
